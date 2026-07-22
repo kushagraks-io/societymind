@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.*
+
+# Builds
+.next/
+out/
+build/
+target/
+
+# Environment Variables
+.env
+.env*.local
+
+# IDEs & OS
+.DS_Store
+.vscode/
+.idea/
+*.iml
